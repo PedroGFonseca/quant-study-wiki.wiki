@@ -1,0 +1,1 @@
+Apparent currently [only supports daily data](https://github.com/facebook/prophet/issues/226), not a good path of exploration for the time being 
