@@ -9,3 +9,4 @@ Welcome to the quant-study-wiki wiki!
 * Deployment
 * Basic trading risk mitigation
 * Data sources
+* Brokers 
