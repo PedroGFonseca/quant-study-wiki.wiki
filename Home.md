@@ -8,5 +8,5 @@ Welcome to the quant-study-wiki wiki!
 * Interactive Brokers API
 * Deployment
 * Basic trading risk mitigation
-* Data sources
+* [Data sources](https://github.com/PedroGFonseca/quant-study-wiki/wiki/data-sources) 
 * Brokers 
